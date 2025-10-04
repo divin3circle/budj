@@ -25,7 +25,12 @@
           "apiKey": "AIzaSyAlJ8-qijs2iq1gLOzMyr0_mfdpdcukPJQ"
         }
       },
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION"
+      ],
+      "package": "com.sylus.abel.budj"
     },
     "web": {
       "output": "static",
@@ -56,6 +61,12 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "ea781c7a-4364-4749-acbe-76f73bbff412"
+      }
     }
   }
 }
